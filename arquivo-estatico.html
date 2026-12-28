@@ -38,9 +38,9 @@ em resultados sustentáveis, mérito e principalmente coerência entre pensament
   <a href="#publicacoes">Primeiros textos</a>
   <a href="#videos">Vídeos</a>
  <a href="#latest">Últimos textos</a>
-<a href="https://rxo-ideias-lideranca.rxo.chatgpt.site/#textos"
+<a href="https://drive.google.com/file/d/1MTSGVUNvU0jIv9rJslDf_6iEBogcDtVk/view?usp=sharing"
    target="_blank"
-   rel="noopener noreferrer">Ideias & Opiniões ↗</a>
+   rel="noopener noreferrer">Livro A Quebra ↗</a>
 <a href="https://github.com/rxo1974Sagaz/RXO" target="_blank">GitHub</a>
 <a href="#" onclick="window.location.reload(); return false;">Atualizar</a>
  </div>
@@ -68,58 +68,8 @@ em resultados sustentáveis, mérito e principalmente coerência entre pensament
       </button>
     </div>
 
-    <script>
-    (function(){
-      function indexarPosts() {
-        const heads = document.querySelectorAll('h2.h1');
-        heads.forEach(h => {
-          const texto = (h.textContent || '').trim();
-          const match = texto.match(/^(\d+)\s*#/);
-          if (match) {
-            const numero = match[1];
-            h.dataset.postNum = numero;
-            if (!h.id) h.id = 'post' + numero;
-          }
-        });
-      }
-
-      function irParaPost(numeroStr) {
-        const numero = String(numeroStr || '').trim();
-        if (!numero) return;
-
-        if (!document.getElementById('post' + numero)) indexarPosts();
-
-        const alvo =
-          document.getElementById('post' + numero) ||
-          document.querySelector(`h2.h1[data-post-num="${numero}"]`);
-
-        if (alvo) {
-          if (!alvo.id) alvo.id = 'post' + numero;
-          history.pushState(null, '', '#post' + numero);
-          alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        } else {
-          alert('Post ' + numero + ' não encontrado.');
-        }
-      }
-
-      document.addEventListener('DOMContentLoaded', () => {
-        indexarPosts();
-
-        if (location.hash && /^#post\d+$/.test(location.hash)) {
-          const alvo = document.querySelector(location.hash);
-          if (alvo) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-
-        const input = document.getElementById('postSearch');
-        const botao = document.getElementById('postSearchBtn');
-
-        botao.addEventListener('click', () => irParaPost(input.value));
-        input.addEventListener('keydown', e => {
-          if (e.key === 'Enter') irParaPost(e.target.value);
-        });
-      });
-    })();
-    </script>
+    <script defer src="assets/js/navigation.js"></script>
+    <script>document.addEventListener("DOMContentLoaded",()=>window.RXO.initNavigation());</script>
 
     <!-- 3 Sugestões de Leitura do Dia -->
     <div class="sugestoes-grid" style="display:flex; gap:20px; margin:30px 0; flex-wrap:wrap;">
@@ -29888,22 +29838,7 @@ Seu navegador não suporta áudio.
   </footer>
 
   <!-- Marca automaticamente o post mais novo para o link "Últimos textos" -->
-  <script>
-  (function() {
-    const pub = document.querySelector('#publicacoes');
-    if (!pub) return;
-    const headers = Array.from(pub.querySelectorAll('h2.h1'));
-    let maxNum = -Infinity, latest = null;
-    for (const h of headers) {
-      const m = h.textContent.trim().match(/^(\d+)\s*#/);
-      if (m) {
-        const n = Number(m[1]);
-        if (n > maxNum) { maxNum = n; latest = h; }
-      }
-    }
-    if (latest) latest.id = 'latest';
-  })();
-  </script>
+
     
 </body>
 </html>

@@ -4,7 +4,7 @@ from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageChops
 repo=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser(description="Compare a versão modular com o HTML estático original.")
+parser=argparse.ArgumentParser(description="Compare a versão modular com o fallback estático do mesmo commit.")
 parser.add_argument('--browser',help='Caminho opcional para Chromium/Chrome')
 parser.add_argument('--output',default='rxo-test-results')
 args=parser.parse_args()
@@ -14,6 +14,7 @@ temp=tempfile.TemporaryDirectory();root=Path(temp.name)
 (root/'baseline').mkdir();(root/'fixtures').mkdir()
 shutil.copy2(repo/'arquivo-estatico.html',root/'baseline/index.html')
 shutil.copy2(repo/'styles.css',root/'baseline/styles.css')
+(root/'baseline/assets').symlink_to(repo/'assets',target_is_directory=True)
 for name in ['cover.png','favicon.png','post001.jpg','post009.jpg','post1000.png','post665.webp','post797.png','post839.png']:
  source=repo/'assets/images'/name
  if source.is_file(): (root/'fixtures'/name).symlink_to(source)
@@ -82,10 +83,11 @@ with sync_playwright() as p:
    compare_shots(pa,pb,label,title,anchor)
   if label=='desktop':
    def search(n,enter=False):
-    pb.locator('#postSearch').fill(str(n))
+    pb.locator('#postSearch').click();pb.locator('#postSearch').fill(str(n))
     if enter:pb.locator('#postSearch').press('Enter')
     else:pb.locator('#postSearchBtn').click()
    search('009');assertcheck('busca_009',pb.evaluate('location.hash')=='#post009')
+   search('550',True);pb.wait_for_timeout(300);actual=pb.evaluate("document.querySelector('#publicacoes h2[data-post-num=\"550\"]').getBoundingClientRect().top");assertcheck('busca_550_posicao',abs(actual)<5,actual)
    search('1',True);assertcheck('busca_1_alias',pb.evaluate('location.hash')=='#post001')
    search('839');assertcheck('busca_839',pb.evaluate('location.hash')=='#post839')
    search('1000',True);assertcheck('busca_1000',pb.evaluate('location.hash')=='#post1000')

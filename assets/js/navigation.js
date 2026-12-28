@@ -27,27 +27,59 @@ window.RXO = window.RXO || {};
     const s = String(numero || "").trim();
     if (!/^\d+$/.test(s)) return null;
     const canon = String(Number(s)).padStart(3, "0");
-    return document.getElementById("post" + s)
-      || document.querySelector('h2.h1[data-post-num="' + s + '"]')
-      || document.getElementById("post" + canon)
-      || document.querySelector('h2.h1[data-post-num="' + canon + '"]');
+    // The historical markup contains a duplicate id in article 839. Search
+    // only numbered headings, never a div or an unrelated duplicate anchor.
+    return document.querySelector('#publicacoes h2.h1[data-post-num="' + canon + '"]')
+      || document.querySelector('#publicacoes h2.h1[data-post-num="' + s + '"]');
   }
-  let scrollGeneration=0;
-  function scrollToTarget(alvo, forceInstant=false) {
-    const token=++scrollGeneration;
-    const far=Math.abs(alvo.getBoundingClientRect().top)>3*window.innerHeight;
-    const instant=forceInstant||far;
-    alvo.scrollIntoView({behavior:instant?"instant":"smooth",block:"start"});
-    // Historical images have no explicit dimensions. Re-align a deep link while their
-    // intrinsic sizes settle; cancel immediately if the reader starts navigating.
-    const delays=instant?[80,200,400,750,1200,1800,2600]:[500,1000,1800];
-    delays.forEach(ms=>setTimeout(()=>{
-      if(token===scrollGeneration && Math.abs(alvo.getBoundingClientRect().top)>2)
-        alvo.scrollIntoView({behavior:"instant",block:"start"});
-    },ms));
+  // Keep an explicit navigation destination aligned while earlier images and
+  // fonts alter document height. A fixed timeout does not work on slow networks.
+  // Manual scrolling or a new navigation releases this guard immediately.
+  let activeTarget=null, alignmentFrame=0, alignmentTimer=0, layoutObserver=null;
+  function visualTop(alvo) {
+    return alvo.getBoundingClientRect().top - (window.visualViewport?.offsetTop || 0);
+  }
+  function alignTarget() {
+    alignmentFrame=0;
+    if (!activeTarget || !activeTarget.isConnected) return;
+    if (Math.abs(visualTop(activeTarget))>2)
+      activeTarget.scrollIntoView({behavior:"instant",block:"start"});
+  }
+  function queueAlignment() {
+    if (activeTarget && !alignmentFrame) alignmentFrame=requestAnimationFrame(alignTarget);
+  }
+  function releaseTarget() {
+    activeTarget=null;
+    if (alignmentFrame) cancelAnimationFrame(alignmentFrame);
+    alignmentFrame=0;
+    if (alignmentTimer) clearInterval(alignmentTimer);
+    alignmentTimer=0;
+    if (layoutObserver) layoutObserver.disconnect();
+    layoutObserver=null;
+  }
+  function scrollToTarget(alvo) {
+    releaseTarget();
+    activeTarget=alvo;
+    alvo.scrollIntoView({behavior:"instant",block:"start"});
+    // ResizeObserver detects layout changes from lazy/eager media above the
+    // selected text. Image load/error and a lightweight interval cover shifts
+    // that do not change the total section height.
+    if (typeof ResizeObserver!=="undefined") {
+      layoutObserver=new ResizeObserver(queueAlignment);
+      layoutObserver.observe(document.body);
+      const section=document.getElementById("publicacoes");
+      if(section) layoutObserver.observe(section);
+    }
+    alignmentTimer=setInterval(queueAlignment,200);
+    queueAlignment();
   }
   for(const event of ["wheel","touchstart","pointerdown","keydown"])
-    window.addEventListener(event,()=>{scrollGeneration++;},{passive:true});
+    window.addEventListener(event,releaseTarget,{passive:true,capture:true});
+  document.addEventListener("load",queueAlignment,true);
+  document.addEventListener("error",queueAlignment,true);
+  window.addEventListener("resize",queueAlignment,{passive:true});
+  window.visualViewport?.addEventListener("resize",queueAlignment,{passive:true});
+  document.fonts?.ready.then(queueAlignment);
   function irParaPost(numeroStr) {
     const numero = String(numeroStr || "").trim();
     if (!numero) return;
@@ -66,6 +98,8 @@ window.RXO = window.RXO || {};
     if (alvo) scrollToTarget(alvo,forceInstant===true);
   }
   RXO.initNavigation = () => {
+    if (RXO.navigationReady) return;
+    RXO.navigationReady=true;
     marcarMaisNovo();
     indexarPosts();
     const input = document.getElementById("postSearch"), botao = document.getElementById("postSearchBtn");

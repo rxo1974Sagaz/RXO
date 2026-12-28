@@ -1,0 +1,263 @@
+[
+  {
+    "name": "repro_antigo",
+    "ok": true,
+    "before": {
+      "top": 0.21875,
+      "hash": "#post550",
+      "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+    },
+    "after": {
+      "top": 7200.21875,
+      "hash": "#post550",
+      "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+    }
+  },
+  {
+    "name": "550_atraso_4s",
+    "ok": true,
+    "before": {
+      "top": 0.21875,
+      "hash": "#post550",
+      "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+    },
+    "after": {
+      "top": 0.21875,
+      "hash": "#post550",
+      "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+    }
+  },
+  {
+    "name": "rolagem_manual_libera",
+    "ok": true,
+    "after": {
+      "top": -649.78125,
+      "hash": "#post550",
+      "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+    }
+  },
+  {
+    "name": "mapa_1000_desktop",
+    "ok": true,
+    "count": 1000,
+    "distinct": 1000,
+    "exact": true
+  },
+  {
+    "name": "busca_desktop_1",
+    "ok": true,
+    "top": -0.125,
+    "hash": "#post001",
+    "heading": "001# A Matemática Que Organizou o Capitalismo - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_9",
+    "ok": true,
+    "top": -0.3125,
+    "hash": "#post009",
+    "heading": "009# A Água Também Dá Marteladas - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_100",
+    "ok": true,
+    "top": -0.4375,
+    "hash": "#post100",
+    "heading": "100# A ONU e a estimava \"porca\" 🐷 - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_249",
+    "ok": true,
+    "top": 0.03125,
+    "hash": "#post249",
+    "heading": "249# Coitada dessa família 😔 - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_400",
+    "ok": true,
+    "top": -0.1875,
+    "hash": "#post400",
+    "heading": "400# Cartão de Crédito é pior que o \"Tigrinho\" - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_500",
+    "ok": true,
+    "top": -0.21875,
+    "hash": "#post500",
+    "heading": "500# O Felipão acabou com a TV por assinatura 🤣🤣🤣 - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_541",
+    "ok": true,
+    "top": 0.21875,
+    "hash": "#post541",
+    "heading": "541# Seu Cliente não merece isso - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_550",
+    "ok": true,
+    "top": 0.125,
+    "hash": "#post550",
+    "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_599",
+    "ok": true,
+    "top": -0.15625,
+    "hash": "#post599",
+    "heading": "599# Moto-Perpétuo é a Terra Plana da Energia - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_665",
+    "ok": true,
+    "top": -0.5,
+    "hash": "#post665",
+    "heading": "665# A Termodinâmica Não Perdoa - 27/12/26"
+  },
+  {
+    "name": "busca_desktop_839",
+    "ok": true,
+    "top": 0.15625,
+    "hash": "#post839",
+    "heading": "839# Avião consome muito combustível? - 04/01/23"
+  },
+  {
+    "name": "busca_desktop_999",
+    "ok": true,
+    "top": 0.34375,
+    "hash": "#post999",
+    "heading": "999# Assim não encaixa! - 05/03/26"
+  },
+  {
+    "name": "busca_desktop_1000",
+    "ok": true,
+    "top": -0.4375,
+    "hash": "#post1000",
+    "heading": "1000# A Quebra - 18/07/26"
+  },
+  {
+    "name": "livro_desktop",
+    "ok": true,
+    "url": "https://drive.google.com/file/d/1MTSGVUNvU0jIv9rJslDf_6iEBogcDtVk/view?usp=sharing"
+  },
+  {
+    "name": "mapa_1000_mobile",
+    "ok": true,
+    "count": 1000,
+    "distinct": 1000,
+    "exact": true
+  },
+  {
+    "name": "busca_mobile_1",
+    "ok": true,
+    "top": -0.1875,
+    "hash": "#post001",
+    "heading": "001# A Matemática Que Organizou o Capitalismo - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_9",
+    "ok": true,
+    "top": 0.28125,
+    "hash": "#post009",
+    "heading": "009# A Água Também Dá Marteladas - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_100",
+    "ok": true,
+    "top": -0.375,
+    "hash": "#post100",
+    "heading": "100# A ONU e a estimava \"porca\" 🐷 - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_249",
+    "ok": true,
+    "top": 0.46875,
+    "hash": "#post249",
+    "heading": "249# Coitada dessa família 😔 - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_400",
+    "ok": true,
+    "top": -0.1875,
+    "hash": "#post400",
+    "heading": "400# Cartão de Crédito é pior que o \"Tigrinho\" - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_500",
+    "ok": true,
+    "top": 0.28125,
+    "hash": "#post500",
+    "heading": "500# O Felipão acabou com a TV por assinatura 🤣🤣🤣 - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_541",
+    "ok": true,
+    "top": 0.03125,
+    "hash": "#post541",
+    "heading": "541# Seu Cliente não merece isso - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_550",
+    "ok": true,
+    "top": 0.0625,
+    "hash": "#post550",
+    "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_599",
+    "ok": true,
+    "top": -0.1875,
+    "hash": "#post599",
+    "heading": "599# Moto-Perpétuo é a Terra Plana da Energia - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_665",
+    "ok": true,
+    "top": 0,
+    "hash": "#post665",
+    "heading": "665# A Termodinâmica Não Perdoa - 27/12/26"
+  },
+  {
+    "name": "busca_mobile_839",
+    "ok": true,
+    "top": -0.453125,
+    "hash": "#post839",
+    "heading": "839# Avião consome muito combustível? - 04/01/23"
+  },
+  {
+    "name": "busca_mobile_999",
+    "ok": true,
+    "top": -0.09375,
+    "hash": "#post999",
+    "heading": "999# Assim não encaixa! - 05/03/26"
+  },
+  {
+    "name": "busca_mobile_1000",
+    "ok": true,
+    "top": 0.28125,
+    "hash": "#post1000",
+    "heading": "1000# A Quebra - 18/07/26"
+  },
+  {
+    "name": "livro_mobile",
+    "ok": true,
+    "url": "https://drive.google.com/file/d/1MTSGVUNvU0jIv9rJslDf_6iEBogcDtVk/view?usp=sharing"
+  },
+  {
+    "name": "link_direto_550",
+    "ok": true,
+    "top": -0.0625,
+    "hash": "#post550",
+    "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+  },
+  {
+    "name": "busca_fallback_550",
+    "ok": true,
+    "top": 0.15625,
+    "hash": "#post550",
+    "heading": "550# \"A Arte da Guerra\" é atemporal - 27/12/26"
+  },
+  {
+    "name": "livro_fallback",
+    "ok": true
+  }
+]

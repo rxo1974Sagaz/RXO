@@ -1,0 +1,438 @@
+{
+  "checks": {
+    "dom_artigos_desktop": {
+      "ok": true,
+      "detail": {
+        "original_sha256": "9fa5daedaeeb4086960a5418eac516fdc4f8d5d301a7ff5b9b6a1704770713d6",
+        "modular_sha256": "9fa5daedaeeb4086960a5418eac516fdc4f8d5d301a7ff5b9b6a1704770713d6"
+      }
+    },
+    "desktop_numbers": {
+      "ok": true,
+      "detail": 1000
+    },
+    "desktop_titles": {
+      "ok": true,
+      "detail": 1000
+    },
+    "desktop_img": {
+      "ok": true,
+      "detail": 1000
+    },
+    "desktop_audio": {
+      "ok": true,
+      "detail": 20
+    },
+    "desktop_video": {
+      "ok": true,
+      "detail": 10
+    },
+    "desktop_suggestions": {
+      "ok": true,
+      "detail": 3
+    },
+    "desktop_categories": {
+      "ok": true,
+      "detail": 2
+    },
+    "desktop_css": {
+      "ok": true,
+      "detail": 2
+    },
+    "desktop_links": {
+      "ok": true,
+      "detail": 2272
+    },
+    "desktop_no_page_errors": {
+      "ok": true,
+      "detail": {
+        "original": [],
+        "modular": []
+      }
+    },
+    "visual_desktop_hero": {
+      "ok": true,
+      "detail": {
+        "pixels": 4,
+        "percent": 0.00033
+      }
+    },
+    "visual_desktop_sobre": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_desktop_001": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_desktop_665": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_desktop_839": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_desktop_audio": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_desktop_latest": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_desktop_videos": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "busca_009": {
+      "ok": true,
+      "detail": null
+    },
+    "busca_550_posicao": {
+      "ok": true,
+      "detail": -0.1875
+    },
+    "busca_1_alias": {
+      "ok": true,
+      "detail": null
+    },
+    "busca_839": {
+      "ok": true,
+      "detail": null
+    },
+    "busca_1000": {
+      "ok": true,
+      "detail": null
+    },
+    "busca_inexistente": {
+      "ok": true,
+      "detail": [
+        "Post 1001 não encontrado."
+      ]
+    },
+    "nav_sobre": {
+      "ok": true,
+      "detail": null
+    },
+    "nav_primeiros": {
+      "ok": true,
+      "detail": null
+    },
+    "nav_ultimos": {
+      "ok": true,
+      "detail": null
+    },
+    "nav_videos": {
+      "ok": true,
+      "detail": null
+    },
+    "sugestao_link": {
+      "ok": true,
+      "detail": null
+    },
+    "retorno_topo": {
+      "ok": true,
+      "detail": null
+    },
+    "atualizar": {
+      "ok": true,
+      "detail": null
+    },
+    "dom_artigos_mobile": {
+      "ok": true,
+      "detail": {
+        "original_sha256": "9fa5daedaeeb4086960a5418eac516fdc4f8d5d301a7ff5b9b6a1704770713d6",
+        "modular_sha256": "9fa5daedaeeb4086960a5418eac516fdc4f8d5d301a7ff5b9b6a1704770713d6"
+      }
+    },
+    "mobile_numbers": {
+      "ok": true,
+      "detail": 1000
+    },
+    "mobile_titles": {
+      "ok": true,
+      "detail": 1000
+    },
+    "mobile_img": {
+      "ok": true,
+      "detail": 1000
+    },
+    "mobile_audio": {
+      "ok": true,
+      "detail": 20
+    },
+    "mobile_video": {
+      "ok": true,
+      "detail": 10
+    },
+    "mobile_suggestions": {
+      "ok": true,
+      "detail": 3
+    },
+    "mobile_categories": {
+      "ok": true,
+      "detail": 2
+    },
+    "mobile_css": {
+      "ok": true,
+      "detail": 2
+    },
+    "mobile_links": {
+      "ok": true,
+      "detail": 2272
+    },
+    "mobile_no_page_errors": {
+      "ok": true,
+      "detail": {
+        "original": [],
+        "modular": []
+      }
+    },
+    "visual_mobile_hero": {
+      "ok": true,
+      "detail": {
+        "pixels": 4,
+        "percent": 0.00122
+      }
+    },
+    "visual_mobile_sobre": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_mobile_001": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_mobile_665": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_mobile_839": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_mobile_audio": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_mobile_latest": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "visual_mobile_videos": {
+      "ok": true,
+      "detail": {
+        "pixels": 0,
+        "percent": 0.0
+      }
+    },
+    "deep_#post001": {
+      "ok": true,
+      "detail": -0.15625
+    },
+    "deep_#post839": {
+      "ok": true,
+      "detail": -0.359375
+    },
+    "deep_#post1000": {
+      "ok": true,
+      "detail": 0.375
+    },
+    "deep_#latest": {
+      "ok": true,
+      "detail": 0.375
+    },
+    "fallback_lote": {
+      "ok": true,
+      "detail": null
+    },
+    "noscript_link": {
+      "ok": true,
+      "detail": null
+    },
+    "fallback_estatico": {
+      "ok": true,
+      "detail": 1002
+    }
+  },
+  "screenshots": [
+    {
+      "viewport": "desktop",
+      "section": "hero",
+      "different_pixels": 4,
+      "fraction": 3.2536196518626974e-06,
+      "bbox": [
+        552,
+        569,
+        555,
+        571
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "section": "sobre",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "desktop",
+      "section": "001",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "desktop",
+      "section": "665",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "desktop",
+      "section": "839",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "desktop",
+      "section": "audio",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "desktop",
+      "section": "latest",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "desktop",
+      "section": "videos",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "hero",
+      "different_pixels": 4,
+      "fraction": 1.2152144853566655e-05,
+      "bbox": [
+        64,
+        693,
+        67,
+        695
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "section": "sobre",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "001",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "665",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "839",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "audio",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "latest",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    },
+    {
+      "viewport": "mobile",
+      "section": "videos",
+      "different_pixels": 0,
+      "fraction": 0.0,
+      "bbox": null
+    }
+  ],
+  "fixtures": [
+    "cover.png",
+    "favicon.png",
+    "post001.jpg",
+    "post009.jpg",
+    "post1000.png",
+    "post665.webp",
+    "post797.png",
+    "post839.png"
+  ],
+  "notes": [
+    "Recursos externos de áudio e vídeo não reproduzidos. URLs, controles e atributos comparados; requisições bloqueadas em ambos os lados.",
+    "Imagens de amostra reais; demais imagens substituídas pelo mesmo placeholder determinístico nos dois lados. Font Awesome remoto bloqueado identicamente."
+  ],
+  "passed": 58,
+  "total": 58
+}
